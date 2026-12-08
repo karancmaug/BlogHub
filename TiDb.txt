@@ -1,0 +1,25 @@
+    HOST:
+
+    gateway01.ap-southeast-1.prod.aws.tidbcloud.com
+
+    PORT:
+
+    4000
+
+    USERNAME:
+
+    362RPoM1tGMi4GJ.root
+
+    PASSWORD:
+
+    <PASSWORD>
+
+    DATABASE:
+
+    sys
+
+    CA:
+
+    <CA_PATH>
+
+    Generated! Password:2KX7OpMmtjZNjEyM

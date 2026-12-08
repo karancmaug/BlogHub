@@ -1,0 +1,11 @@
+export { default as HomePage } from './HomePage';
+export { default as LoginPage } from './LoginPage';
+export { default as RegistrationPage } from './RegistrationPage';
+export { default as AboutUsPage } from './AboutUsPage';
+export { default as ContactUsPage } from './ContactUsPage';
+export { default as PostEditorPage } from './PostEditorPage';
+export { default as ArticleDetailPage } from './ArticleDetailPage';
+export { default as UserDashboardPage } from './UserDashboardPage';
+export { default as AuthorProfilePage } from './AuthorProfilePage';
+export { default as AdminDashboardPage } from './AdminDashboardPage';
+export { default as NotFoundPage } from './NotFoundPage';
